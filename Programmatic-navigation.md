@@ -10,6 +10,6 @@ This will automatically trigger choo's built-in [`setLocation`](https://github.c
 #### browser history routing (default)
 The default routing in choo uses HTML5's browser history API. There's no way for JavaScript to observe when a new state has been pushed via `.pushState()`, so it's a two-command process.
 ```javascript
-send('app:location', {location: 'foo'})
+send('location:setLocation', { location: 'foo' })
 window.history.pushState({}, null, 'foo')
 ```
